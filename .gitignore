@@ -1,0 +1,37 @@
+# =========================================
+# GENERAL - Sabke liye common
+# =========================================
+
+# Environment variables - Security ke liye sabse zaroori
+.env
+.env.local
+.env.development
+.env.production
+
+# OS ya Editor specific files
+.DS_Store
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+
+# =========================================
+# BACKEND (Node.js/Express)
+# =========================================
+
+# Backend ki dependencies ko ignore karein
+/backend/node_modules
+
+
+# =========================================
+# FRONTEND (React/Vite)
+# =========================================
+
+# Frontend ki dependencies ko ignore karein
+/frontend/node_modules
+
+# Frontend ka build output folder (jab project deploy ke liye taiyaar hota hai)
+/frontend/dist
+/frontend/build
